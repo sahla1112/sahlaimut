@@ -1,0 +1,13 @@
+.sahla{
+    width:150px;
+    height: 150px;
+    background-color: blue;
+    color:white;
+    display:flex;
+
+    align-items:center;
+    text-align: center;
+    border-radius:10px;
+    font-size: 18px;
+    margin: 50px auto;
+}
